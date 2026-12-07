@@ -1,0 +1,27 @@
+# Data the pipeline builds or downloads. None of it is versioned: the corpus is
+# licensed text, the parsed needs quote the product profiles, and outputs hold
+# matches and model responses. demo/build_synthetic_corpus.py recreates a small
+# stand-in for the first four.
+patents.db
+patents.db-*
+*.faiss
+patent_ids.json
+publication_ids.json
+who_tpp_needs*.json
+pub_adaptive_thresholds.json
+lens_query_plan.json
+openalex_cache/
+outputs/
+find_pdfs/
+new_who_pdfs/
+unicef_tpps/
+
+# Secrets. Keys are read from the environment.
+.env
+.env.*
+nohup.out
+
+venv/
+__pycache__/
+*.pyc
+.DS_Store
